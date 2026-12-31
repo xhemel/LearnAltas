@@ -1,0 +1,11 @@
+{
+  "id": "vary",
+  "mode": "model",
+  "model": "model.json",
+  "prompt": {
+    "en": "At a constant speed of 2 m/s, how far does the cart move?",
+    "zh": "小车以 2 m/s 匀速运动，能走多远？"
+  },
+  "title": "Vary the elapsed time",
+  "type": "simulation"
+}

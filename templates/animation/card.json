@@ -1,0 +1,35 @@
+{
+  "frames": [
+    {
+      "caption": {
+        "en": "The marker is at 0 m.",
+        "zh": "标记在 0 米处。"
+      },
+      "id": "frame-0",
+      "image": "assets/scale-0.svg",
+      "label": "0 s"
+    },
+    {
+      "caption": {
+        "en": "The marker is at 2 m.",
+        "zh": "标记在 2 米处。"
+      },
+      "id": "frame-1",
+      "image": "assets/scale-1.svg",
+      "label": "1 s"
+    },
+    {
+      "caption": {
+        "en": "The marker is at 4 m.",
+        "zh": "标记在 4 米处。"
+      },
+      "id": "frame-2",
+      "image": "assets/scale-2.svg",
+      "label": "2 s"
+    }
+  ],
+  "id": "travel",
+  "mode": "frames",
+  "title": "Follow the cart",
+  "type": "animation"
+}

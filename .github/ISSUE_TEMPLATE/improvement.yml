@@ -1,0 +1,24 @@
+name: Improve the reader
+description: Suggest a change to a study flow, accessibility or teaching interaction.
+title: "[Idea] "
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: Learning goal and current difficulty
+      description: Use an invented example. Keep private course material out of public reports.
+    validations:
+      required: true
+  - type: textarea
+    id: outcome
+    attributes:
+      label: Proposed behavior
+    validations:
+      required: true
+  - type: textarea
+    id: acceptance
+    attributes:
+      label: How could we tell that it works?
+      description: Include keyboard and touch behavior where relevant.
+    validations:
+      required: true

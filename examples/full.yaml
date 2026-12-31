@@ -1,0 +1,29 @@
+version: 1
+id: measurement-full
+name: Learn Atlas
+subject: Measurement
+modules:
+  lessons: true
+  vocabulary: true
+  questions: true
+  mistakes: true
+  exams: true
+  statistics: true
+  cards: true
+languages:
+- en
+- zh
+scheduler:
+  terms:
+  - 1
+  - 3
+  - 7
+  - 14
+  - 30
+  questions:
+  - 1
+  - 3
+  - 7
+  - 14
+  - 30
+  - 60

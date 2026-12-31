@@ -1,0 +1,10 @@
+version: 1
+units:
+  - id: observations
+    title: {en: Measuring motion, zh: 观察运动}
+    chapters:
+      - id: comparing
+        title: {en: From a reading to a rate, zh: 从读数到速率}
+        lessons:
+          - {id: measuring, number: '1.1'}
+          - {id: applying, number: '1.2'}

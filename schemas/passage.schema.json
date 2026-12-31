@@ -1,0 +1,60 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "Learn Atlas passage",
+  "type": "object",
+  "properties": {
+    "id": {
+      "type": "string",
+      "pattern": "^[A-Za-z0-9][A-Za-z0-9_.-]{0,119}$"
+    },
+    "stimulus": {
+      "type": "string",
+      "minLength": 1,
+      "pattern": "\\S"
+    },
+    "table": {
+      "type": "array",
+      "items": {
+        "type": "array",
+        "items": {
+          "anyOf": [
+            {
+              "type": "string",
+              "minLength": 1,
+              "pattern": "\\S"
+            },
+            {
+              "type": "number"
+            }
+          ]
+        },
+        "minItems": 1
+      },
+      "minItems": 2
+    },
+    "image": {
+      "type": "string",
+      "minLength": 1,
+      "pattern": "\\S"
+    },
+    "alt": {
+      "type": "string",
+      "minLength": 1,
+      "pattern": "\\S"
+    },
+    "caption": {
+      "type": "string",
+      "minLength": 1,
+      "pattern": "\\S"
+    },
+    "source": {
+      "type": "string",
+      "minLength": 1,
+      "pattern": "\\S"
+    }
+  },
+  "required": [
+    "id"
+  ],
+  "additionalProperties": false
+}

@@ -1,0 +1,159 @@
+/* Additions follow the prototype's spacing and type scale. */
+body{overflow-wrap:anywhere}
+select,input,textarea{font:inherit;color:inherit}
+textarea,select,summary,button,a,input{scroll-margin-block:135px 75px}
+summary{cursor:pointer;font-size:15px;color:var(--green);font-weight:550;padding:10px 0}
+summary:hover,.source:hover{text-decoration:underline;text-underline-offset:4px}
+:where(textarea,select,input,summary):focus-visible{outline:3px solid #d59738;outline-offset:3px}
+button:disabled{cursor:default}
+button.primary:disabled,.pager button:disabled{opacity:.46}
+#english,.gloss{max-width:100%;overflow-wrap:anywhere}
+#termName{min-width:0}
+#termDef strong{line-height:1.38}
+.gloss.found{background:#fff0b8;outline:3px solid #fff0b8}
+#termPop{overflow-wrap:anywhere}
+#termPop .toolBtn{width:40px;height:40px}
+#termPop [data-label="1"]{width:auto}
+#lessonTitle,.lesson h1,.labTitle{overflow-wrap:anywhere}
+.wordEnd{white-space:nowrap;display:inline-block;max-width:100%}
+.wordEnd button{white-space:normal}
+:is(.goals,.prose,.closing,#dashboard) .gloss.basicTerm:not(:hover,:focus-visible,[aria-expanded=true]){text-decoration-color:#abc0b1}
+.quoted .gloss.paired{background:#e3f3df;text-decoration-style:solid}
+#termDetail .entry .gloss{font-size:inherit;font-weight:inherit}
+#termDetail .wordBack{text-align:left;overflow-wrap:anywhere;min-height:40px}
+#termDetail .wordBack+.row{flex-shrink:0}
+#english.longTerm{font-size:clamp(23px,2.45vw,32px)}
+#dashboard :is(.lesson,.word,.review),#dashboard .lesson .actions>div{min-width:0}
+.quickLinks,.statsFoot,.readingLinks,.chapterEnd,.practiceTools,.sourceList,.keyList{display:flex;align-items:center;gap:12px 20px;flex-wrap:wrap}
+.quickLinks{margin-top:18px}
+.statsFoot{justify-content:space-between;color:#53695e;font-size:14px;margin-top:12px}
+.aboutStats{font-size:14px;color:#4d6656;margin-top:16px}
+.aboutStats summary{font-size:14px}
+#dataTools{min-height:36px}
+#practiceNav,#catalogPractice{margin:26px 0 0}
+.reading :is(#practiceNav,#catalogPractice,#reviewNav,#catalogExam){display:none}
+#practice{max-width:790px;padding:33px 0 90px}
+#practice h1{font:600 36px/1.2 Georgia,serif;margin:23px 0 26px}
+.practiceTools{gap:12px}
+#scope{flex:1 1 280px}
+.practiceTools select,textarea{min-width:0;max-width:100%;border-radius:10px;border:1px solid #bbd4c0;padding:9px 12px;background:white}
+.practiceTools select{height:44px}
+textarea{display:block;width:100%;resize:vertical;font-size:16px;margin:12px 0}
+.qtable{max-width:100%;overflow:auto;margin:14px 0 20px}
+.qtable table{font-size:14px;border-collapse:collapse;width:100%;background:white;overflow-wrap:normal}
+.qtable :is(th,td){padding:9px;border:1px solid var(--line);text-align:left}
+.qtable th{font-weight:600;background:#ebf2e9}
+.examGuide{margin-top:12px;font-size:15px}
+.examGuide p{margin:8px 0}
+.examGuide b{font-weight:500}
+.examGuide span{color:#53695e}
+.quoted{border-left:3px solid #bddac5;margin:27px 0;padding-left:20px}
+.quoted .between{flex-wrap:wrap;color:#607568}
+.quoted blockquote{margin:8px 0;font:19px/1.65 Georgia,serif;color:#253f32}
+.quoted p:lang(zh),.prose [lang=zh-CN] p,.frameText p:lang(zh){font:16px/1.9 -apple-system,BlinkMacSystemFont,"PingFang SC","Microsoft YaHei",sans-serif}
+.quoted details p{margin:3px 0 12px}
+.source{display:inline-flex;gap:6px;align-items:center;color:#36604d;font-size:13px;min-height:36px;text-decoration:underline;text-underline-offset:3px}
+#moreReading{clear:both;margin-top:30px}
+.readingLinks{margin-bottom:20px;justify-content:space-between}
+.readingLinks a,.readingLinks button,.chapterEnd button{min-height:44px}
+#moreReading>details{border-block-start:1px solid var(--line);padding:4px 0}
+#moreReading>details>summary{font-size:17px;padding:14px 0}
+#moreReading small,.notesIntro{font-size:14px;color:#607568;font-weight:400}
+.notesFigure{width:100%;max-width:620px;margin:auto}
+.notesFigure svg.diagram{display:block;max-width:100%;width:100%;height:auto;min-width:0}
+.frameStepper{display:flex;align-items:center;justify-content:center;gap:12px;margin:10px auto}
+.frameStepper button{min-height:44px;min-width:44px;justify-content:center;font-size:22px}
+.frameStepper input{flex:1;min-width:0;max-width:340px;accent-color:var(--green);height:34px}
+.frameStepper button:disabled{opacity:.45}
+.frameText h4{margin:8px 0 4px}
+.frameText p:lang(zh){margin:6px 0}
+.keyList{margin:10px 0 18px}
+.chapterEnd{border-top:1px solid var(--line);padding-top:24px}
+#complete[aria-pressed=true]{color:#176146}
+#material,#transfer{border:0;padding:24px;width:min(94%,980px);max-height:92dvh;border-radius:20px;color:var(--ink);overscroll-behavior:contain}
+#transfer{width:min(94%,520px)}
+#material::backdrop,#transfer::backdrop{background:#0d2d284d}
+#material h2,#transfer h2{font-size:21px}
+#material .toolBtn,#transfer .toolBtn{min-width:40px;min-height:40px}
+.pager{margin:10px 0;flex-wrap:wrap;gap:6px}
+.pager input{width:62px;border:1px solid var(--line);padding:7px 6px;border-radius:6px;background:#fff}
+.paper canvas{display:block;width:100%;height:auto}
+.paper canvas:not(.loaded){opacity:0}
+.paper small{display:block;text-align:center}
+#material .download{margin:18px 0 6px;min-height:40px}
+#transfer section{padding:16px 0;border-top:1px solid var(--line)}
+#transfer p{font-size:15px;line-height:1.7;margin:12px 0}
+#transfer label{display:block}
+#importFile{display:block;margin-top:10px;width:100%;font-size:14px}
+@media(max-width:740px){
+ #material,#transfer{padding:16px;width:90%}
+ #practice{padding-top:22px}
+ .quickLinks :is(a,button),.statsFoot button,.pager,.pager button,#material .download{font-size:13px}
+ .pager input{width:44px}
+ .quoted{padding-left:12px}
+ .quoted blockquote{font-size:17px}
+ .readingLinks,.chapterEnd,.quickLinks{gap:8px}
+ .chapterEnd .primary{font-size:14px;padding:10px 13px}
+ .readingLinks .link,.chapterEnd .link{font-size:14px}
+ #moreReading>details>summary{font-size:16px}
+ #moreReading small{font-size:13px}
+}
+@media(max-width:380px){
+ .pager{font-size:12px}.pager button{font-size:12px}
+ .wordEnd{white-space:normal}
+}
+header :is(button,a,select),#mobileMenu,dialog :is(button,a,select),#termPop button{scroll-margin:0}
+#dashboard .review .quickLinks{margin-top:22px}
+#courseBody .prose .frameText p{font:16px/1.82 -apple-system,BlinkMacSystemFont,"PingFang SC","Microsoft YaHei",sans-serif}
+#courseBody .lessonCard{min-width:0}
+#courseBody .lessonCard .gloss{font-size:inherit}
+@media(max-width:740px){.quickLinks .link{margin-left:auto}.quickLinks .link svg{display:inline}}
+.bookTools .answers{display:flex;gap:6px;flex-wrap:wrap;margin:7px 0}
+.bookTools .lab-actions{margin:0;width:100%}
+#courseBody .bookTools .labResult p{font:15px/1.72 -apple-system,BlinkMacSystemFont,"PingFang SC","Microsoft YaHei",sans-serif;margin:9px 0}
+/* Let the whole action move to the next line before its label can split. */
+#dashboard .lesson .actions{flex-wrap:wrap;row-gap:12px}
+#dashboard .lesson .actions .track{min-width:max-content;width:auto;flex:1 0 max-content}
+#dashboard .track .between,#dashboard .actions .primary{white-space:nowrap}
+
+.chapterTag{font-size:14px;font-weight:550;line-height:1.5;color:#537060;margin:22px 0 5px}
+.outlineUnit .chapterTag{font-size:13px;margin-top:12px}
+.topicBtn span{min-width:36px}
+#courseBody .sectionText{margin:30px 0 20px;display:flow-root}
+.sectionText .source{margin-top:-10px}
+.still.notesFigure{margin:26px auto;pointer-events:none}
+.still figcaption{font-size:14px;line-height:1.6;color:#50665a;text-align:center;margin:9px 0}
+.reasonHelp,.reasoning,#courseBody h3:not(.cardPrompt){margin:26px 0 12px}
+.reasoning ol{padding-inline-start:24px;line-height:1.85}
+#reviewNav,#catalogExam{margin:20px 20px 0 0}
+#unitsNav .link{display:flex;width:fit-content;min-height:44px;margin:12px auto 0}
+.reading #unitsNav .link{display:none}
+#practice p{line-height:1.65;margin:12px 0}
+.examRows .unitName{margin:36px 0 12px;font:600 24px/1.3 Georgia,serif}
+.examRow{border-top:1px solid var(--line);padding:5px 0;scroll-margin:105px}
+.examRow>summary{font-size:17px;line-height:1.55}
+.examRow small{color:#4b6357;font-weight:400}
+.examRow summary small{float:right}
+.examRow .between{flex-wrap:wrap;gap:10px;margin-bottom:20px}
+.examRow .lessonRow{padding-block:9px}
+.examRow p:lang(zh){line-height:1.9!important}
+.tokens,.targetRow{display:flex;align-items:center;gap:12px;flex-wrap:wrap;margin:14px 0}
+.token,.target{font-weight:500;min-height:44px;line-height:1.45;border:1px solid #aecab5;background:white;border-radius:12px;padding:10px 15px;text-align:left;color:var(--green)}
+.token.placed{background:#edf5ef}
+.token[aria-pressed=true]{background:var(--green);color:white}
+.targetRow .target{flex:1 1 120px;border-style:dashed}
+.targetRow span{flex:2 1 150px;line-height:1.58}
+.targetRow strong{display:block;color:var(--green)}
+.target.good,.target.bad{border-style:solid}
+.target.good{background:#e2f2e2}
+.target.bad{background:#fff1e6}
+.target .icon{width:18px;height:18px;vertical-align:middle;margin-left:8px}
+@media(max-width:740px){.topicBtn span{min-width:34px}.lessonRow .no{min-width:39px}}
+
+.topicBtn span,.lessonRow .no{flex:none;width:47px;white-space:nowrap}
+.topicBtn{gap:5px}
+
+.sectionText .source:not(:hover,:focus-visible){text-decoration:none;color:#587364}
+.frameStepper .playSteps{min-width:50px;font-size:14px}
+#bankCard .cardFoot{justify-content:space-between;flex-wrap:wrap;gap:12px}
+@media(max-width:420px){.frameStepper{gap:3px}.frameStepper input{width:0}}

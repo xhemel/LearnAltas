@@ -1,0 +1,5 @@
+fastjsonschema==2.22.3
+latex2mathml==3.81.1
+markdown-it-py==4.4.0
+mdurl==0.1.2
+pyyaml==6.0.5

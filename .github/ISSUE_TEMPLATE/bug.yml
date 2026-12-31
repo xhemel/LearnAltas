@@ -1,0 +1,33 @@
+name: Report a bug
+description: Describe a reproducible problem using the public preview or invented data.
+title: "[Bug] "
+body:
+  - type: markdown
+    attributes:
+      value: Keep course files, screenshots of private materials, progress exports and personal information out of public reports.
+  - type: input
+    id: environment
+    attributes:
+      label: Browser, device and reader edition
+      placeholder: Safari on iPad, landscape, reader 3.0
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      description: Start from the homepage. Use sample terms and invented answers.
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected behavior
+    validations:
+      required: true
+  - type: textarea
+    id: actual
+    attributes:
+      label: Observed behavior
+    validations:
+      required: true

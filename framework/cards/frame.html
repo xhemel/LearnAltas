@@ -1,0 +1,68 @@
+<!doctype html><html lang="en"><head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; img-src data:; font-src data:; media-src data:; connect-src 'none'; frame-src 'none'; object-src 'none'; worker-src 'none'; form-action 'none'; base-uri 'none'">
+<meta name="referrer" content="no-referrer">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<style>
+*{box-sizing:border-box}body{margin:0;font:16px/1.5 -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;color:#233d30;overflow-wrap:anywhere}
+#root{display:flow-root;padding:4px;max-width:100%}
+button,select,input{font:inherit;color:inherit}button{cursor:pointer}button:disabled{cursor:default}
+:focus-visible{outline:3px solid #d59738;outline-offset:2px}
+img,svg,canvas{max-width:100%}[hidden]{display:none!important}
+</style></head>
+<body><div id="root"></div>
+<script>
+'use strict';
+addEventListener('message',function initialize(e){
+ if(e.source!==parent||e.data?.format!=='learn-card/1'||e.ports.length!==1)return;
+ removeEventListener('message',initialize);
+ const port=e.ports[0],input=e.data,root=document.getElementById('root');
+ const send=(kind,detail)=>port.postMessage({kind,detail});
+ const pending=new Map();
+ let step=input.position||0,listener,serial=0;
+ const api=Object.freeze({
+  version:1,root,language:input.language,params:input.params,assets:input.assets,state:input.state,
+  get position(){return step},
+  onFrame(fn){listener=fn;fn(step)},
+  seek(index){send("seek",index)},
+  caption(title,body){send('caption',{title,body})},
+  status(label){send('status',String(label))},
+  save(value){send('save',value)},
+  capabilities:Object.freeze(input.capabilities),
+  terms:Object.freeze(input.terms),
+  lookup(id,element){
+   if(!Object.hasOwn(input.terms,id))return;
+   const {left,top,width,height}=element.getBoundingClientRect();
+   send('lookup',{id,left,top,width,height});
+  },
+  questions:Object.freeze(input.items),
+  submit(id,selection){
+   if(!Object.hasOwn(input.items,id))return Promise.reject(Error('Question unavailable'));
+   const token=++serial;
+   return new Promise((resolve,reject)=>{
+    pending.set(token,{resolve,reject});
+    send('submit',{id,selection,token});
+   });
+  }
+ });
+ port.onmessage=({data})=>{
+  if(data.kind==='frame'){step=data.detail;listener?.(step)}
+  if(data.kind==='result'){
+   const r=data.detail,request=pending.get(r.token);pending.delete(r.token);
+   if(request)r.failed?request.reject(Error('Invalid response')):request.resolve(r);
+  }
+ };
+ document.documentElement.lang=input.language==='zh'?'zh-CN':'en';
+ const css=document.createElement('style');
+ css.textContent=input.style;document.head.append(css);
+ const size=()=>send('resize',Math.ceil(root.getBoundingClientRect().height)+2);
+ new ResizeObserver(size).observe(root);
+ addEventListener('error',()=>send('error'));
+ addEventListener('unhandledrejection',()=>send('error'));
+ Object.defineProperty(window,'LearnCard',{value:api});
+ const script=document.createElement('script');
+ script.textContent='(function(api){\n"use strict";\n'+input.code+'\n})(window.LearnCard);';
+ document.body.append(script);
+ size();send('ready');
+});
+</script></body></html>

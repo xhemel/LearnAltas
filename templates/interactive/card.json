@@ -1,0 +1,22 @@
+{
+  "frames": [
+    {
+      "caption": {
+        "en": "Start at zero.",
+        "zh": "从 0 开始。"
+      },
+      "id": "start"
+    },
+    {
+      "caption": {
+        "en": "Count gaps, not marks.",
+        "zh": "数两道刻度之间的空格。"
+      },
+      "id": "end"
+    }
+  ],
+  "id": "read",
+  "mode": "frames",
+  "title": "Read the ruler",
+  "type": "interactive"
+}

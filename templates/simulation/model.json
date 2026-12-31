@@ -1,0 +1,47 @@
+{
+  "axis": {
+    "en": "Elapsed time",
+    "zh": "经过的时间"
+  },
+  "control": "range",
+  "initial": 1,
+  "max": 2,
+  "min": 0,
+  "presets": [
+    {
+      "label": "0 s",
+      "value": 0
+    },
+    {
+      "label": "2 s",
+      "value": 2
+    }
+  ],
+  "states": [
+    {
+      "caption": {
+        "en": "The marker is at 0 m.",
+        "zh": "标记在 0 米处。"
+      },
+      "image": "assets/scale-0.svg",
+      "label": "0 s"
+    },
+    {
+      "caption": {
+        "en": "The marker is at 2 m.",
+        "zh": "标记在 2 米处。"
+      },
+      "image": "assets/scale-1.svg",
+      "label": "1 s"
+    },
+    {
+      "caption": {
+        "en": "The marker is at 4 m.",
+        "zh": "标记在 4 米处。"
+      },
+      "image": "assets/scale-2.svg",
+      "label": "2 s"
+    }
+  ],
+  "step": 1
+}

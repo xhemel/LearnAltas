@@ -1,0 +1,12 @@
+{
+  "name": "learn-atlas",
+  "version": "3.0.0",
+  "devDependencies": {
+    "prettier": "3.10.3"
+  },
+  "private": true,
+  "scripts": {
+    "format": "prettier --write framework/**/*.js modules/**/*.js tests/*.cjs",
+    "check": "prettier --check framework/**/*.js modules/**/*.js tests/*.cjs"
+  }
+}

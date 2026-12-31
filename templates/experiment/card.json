@@ -1,0 +1,22 @@
+{
+  "frames": [
+    {
+      "caption": {
+        "en": "Predict the distance after twice the time at constant speed.",
+        "zh": "速率不变，时间加倍，路程如何变化？"
+      },
+      "id": "ask"
+    },
+    {
+      "caption": {
+        "en": "The distance doubles.",
+        "zh": "路程加倍。"
+      },
+      "id": "see"
+    }
+  ],
+  "id": "observe",
+  "mode": "frames",
+  "title": "Check a prediction",
+  "type": "experiment"
+}

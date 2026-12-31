@@ -1,0 +1,16 @@
+{
+  "format": "term",
+  "id": "rate",
+  "languages": [
+    "en",
+    "zh"
+  ],
+  "lessons": [
+    "measuring"
+  ],
+  "related": [
+    "distance"
+  ],
+  "revision": 1,
+  "version": 1
+}

@@ -1,0 +1,75 @@
+/* The dictionary may have four-digit counts and long chemical names. */
+.wordBand .digits,.wordBand .link,.wordProgress,.roundCount{font-variant-numeric:tabular-nums}
+.wordBand .digits,.wordBand .digits em{white-space:nowrap}
+.wordBand .digits:has(#nLearned[data-long]){font-size:44px}
+.wordBand>div{min-width:0}
+.wordBand+.studyTools{scroll-margin-top:90px}
+.wordBand+.studyTools .studyTabs button{min-height:44px}
+.wordRow button.gloss,.wordRow .meaning,.wordsPager button{min-height:44px}
+.wordRow .idx,.wordStatus{color:#607466;letter-spacing:0}
+.wordRow button.gloss,.entry .entryTitle,.entry p,.place,.studyChoice span,.wordRow .meaning{overflow-wrap:anywhere;text-align:left}
+.wordsPager{border-top:1px solid var(--line);display:flex;justify-content:space-between;align-items:center;gap:8px;padding:16px 0;color:#536d5e;font-size:14px}
+.wordsPager button:first-child svg{transform:rotate(180deg)}
+.wordsPager button:disabled{color:#75847b;cursor:default;text-decoration:none}
+.wordSource{display:block;color:#607568;font-size:13px;margin-top:9px}
+.entry .entryExample p[lang=en]{line-height:1.57}
+.entry .entryExample p[lang=en] b{font-weight:600;color:var(--green)}
+.entry .entryMeaning p strong{font-weight:600}
+#termDetail .entry .entryExample{margin-top:16px}
+.entry .entryExample div,.studyChoice,.studyChoice span{min-width:0}
+.entry .entryExample .termFigure{max-width:100%}
+.typeSteps{flex-wrap:wrap;row-gap:3px}
+.roundCount{color:#5e7367;font-size:13px;font-weight:400;margin-left:9px;white-space:nowrap}
+#spellHint{position:static;overflow-wrap:anywhere}
+#spellHint small{display:block;font-size:13px;margin-top:8px}
+#spellOverflow{color:#92391d;margin-top:6px}
+#writeWord{grid-template-columns:minmax(0,1fr);padding-block:clamp(22px,6vh,64px)}
+#spellDefinition{overflow-wrap:anywhere}
+.letterCell{flex-shrink:1}
+.letterGroup{flex-shrink:1}
+@media(max-width:760px){
+ .wordRow{grid-template-columns:31px minmax(0,1fr) auto;column-gap:6px}
+ .wordRow button.gloss{font-size:clamp(17px,5.1vw,21px)}
+ .wordBand .digits:has(#nLearned[data-long]){font-size:34px}
+ .wordBand .digits em{font-size:17px}
+}
+@media(max-width:550px){
+ .wordRow .idx{font-size:12px}
+ .wordBand .digits{font-size:34px}
+ .wordBand .digits:has(#nLearned[data-long]){font-size:clamp(23px,6vw,32px)}
+ .wordBand .digits em{font-size:clamp(13px,3.8vw,16px);transform:translateY(3px)}
+ .wordBand .digits,.wordProgress{gap:5px}
+ .wordBand .link{white-space:nowrap}
+ .wordsPager,.wordsPager .link{font-size:13px;gap:4px}
+ .wordBand+.studyTools .studyTabs{gap:8px;flex-wrap:wrap}
+ .roundCount{font-size:12px;margin-left:3px}
+ .letterLine{--gap:2px;--break:7px}
+ .wordBand .digits,.wordBand .wordProgress{margin-top:auto}
+ .wordBand>div{display:flex;flex-direction:column}
+}
+@media(max-width:385px){
+ .roundHead{padding-inline:11px}
+ .roundHead .backCount button{margin-left:-7px;width:34px}
+ .roundTools{gap:2px}
+ .roundHead .roundCount{margin-left:1px}
+ #studyHub .ratings kbd{display:none}
+ .wordBand .link{white-space:normal;text-align:left}
+ .wordRow .wordTools .toolBtn{min-width:39px}
+ .wordRow .wordTools .wordStatus{min-width:28px}
+ .wordRow{grid-template-columns:29px minmax(0,1fr) auto;column-gap:4px}
+ .wordsPager button .icon{display:none}
+ .wordRow .idx{font-size:11px}
+}
+/* A long name needs room to wrap at the minimum mobile input size. */
+.spellBox textarea#typedTerm{
+ display:block;appearance:none;-webkit-appearance:none;resize:none;margin:0;outline:0;border:0;
+ padding:4px 6px;width:100%;min-width:0;min-height:1.5em;background:transparent;overflow:hidden;
+ font:700 16px/1.25 -apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif;
+ letter-spacing:-.035em;color:var(--ink);text-align:center;caret-color:var(--green);overflow-wrap:anywhere;
+}
+#studyHub:has(.roundHead) textarea#typedTerm:focus-visible{outline:none}
+.spellBox textarea#typedTerm::selection{background:#cbe7d6}
+.readingNote{color:#536d5f;font-size:14px}
+.readingNote summary{cursor:pointer;width:fit-content;padding:10px 0;font-weight:550}
+.readingNote p[lang]{font-size:15px;margin-top:0}
+.hintTranslation{display:block;margin-top:6px}

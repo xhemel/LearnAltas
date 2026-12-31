@@ -1,0 +1,12 @@
+{
+  "entry": "index.js",
+  "id": "clicker",
+  "mode": "custom",
+  "params": {
+    "step": 2
+  },
+  "stateVersion": 1,
+  "style": "style.css",
+  "title": "Count one-second intervals",
+  "type": "custom"
+}

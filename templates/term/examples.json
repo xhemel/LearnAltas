@@ -1,0 +1,13 @@
+[
+  {
+    "en": "The cart moves at a rate of two metres per second.",
+    "spans": [
+      [
+        20,
+        24
+      ]
+    ],
+    "translation": "小车以每秒两米的速率前进。",
+    "zh": "per second 说明把每一秒当成比较单位。"
+  }
+]

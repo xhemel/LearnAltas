@@ -1,0 +1,24 @@
+{
+  "format": "lesson",
+  "id": "measuring",
+  "languages": [
+    "en",
+    "zh"
+  ],
+  "prompt": {
+    "en": "Why divide by time?",
+    "zh": "为什么要除以时间？"
+  },
+  "revision": 1,
+  "terms": [
+    "rate",
+    "distance",
+    "interval",
+    "unit"
+  ],
+  "title": {
+    "en": "Distance and time",
+    "zh": "路程与时间"
+  },
+  "version": 1
+}

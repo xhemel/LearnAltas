@@ -1,0 +1,18 @@
+{
+  "aliases": [
+    "rates"
+  ],
+  "contexts": {
+    "measuring": {
+      "en": "Change in one quantity per unit of another.",
+      "zh": "per second 说明把每一秒当成比较单位。"
+    }
+  },
+  "definition": {
+    "en": "Change in one quantity per unit of another.",
+    "zh": "一个量每增加一个单位，另一个量平均改变多少。"
+  },
+  "illustration": "images/path.svg",
+  "name": "rate",
+  "zh": "速率"
+}

@@ -1,0 +1,67 @@
+/* The existing shell supplies all reading widths, colors and typography. */
+[hidden]{display:none!important}
+.top.single,.metrics:has(>div[hidden]){grid-template-columns:minmax(0,1fr)}
+.metrics:has(>div[hidden]):has(>div:first-child:not([hidden])~div:last-child:not([hidden])){grid-template-columns:repeat(2,minmax(0,1fr))}
+.withoutStats #home{min-height:auto}
+.dataFoot{display:flex;justify-content:flex-end;margin:10px 0 24px}
+#home .quickLinks,.practiceTools,.reviewNote,.shortAnswer{flex-wrap:wrap}
+#home .quickLinks{gap:8px 20px}
+.nextReview{font-weight:400;color:#536e5e}
+.dueLink,.reviewNote .link,.shortAnswer button{min-height:44px}
+.reviewNote{display:flex;align-items:center;justify-content:space-between;gap:6px 14px;font-size:14px;margin-top:12px}
+.reviewNote details{width:100%}
+.reviewNote details p{margin:7px 0;font-size:14px}
+#localVersions{display:grid;justify-items:start;gap:.4em}
+#localVersions details button{display:block;text-align:left;padding:10px 0}
+.fullReview{grid-column:1/-1;min-width:0}
+.shortAnswer{display:flex;align-items:center;gap:12px;margin:18px 0}
+.shortAnswer input{width:10em;max-width:55vw;background:white;border-radius:10px;min-height:44px;padding:6px 10px;border:1px solid #b1c6b6}
+.questionImage,.notesFigure,.termFigure{max-width:100%}
+.questionImage img,.notesFigure img,.termFigure img{display:block;width:100%;height:auto}
+.termFigure{margin:0}
+.termReading{font-size:16px;line-height:1.65;margin-block:16px}
+.termReading p,.termReading:lang(zh) p{font:inherit;margin:10px 0}
+.termReading h2{font-size:19px;margin:18px 0 8px}
+.termReading .keyList{display:flex;flex-wrap:wrap;gap:8px 14px}
+.prose img,.termReading img{display:block;margin:auto;max-width:100%;height:auto}
+.prose table,.termReading table{display:block;overflow-x:auto;border-collapse:collapse;max-width:100%;margin:20px 0}
+.prose :is(th,td),.termReading :is(th,td){text-align:left;padding:.55em .8em;border-bottom:1px solid var(--line)}
+.prose blockquote{margin:18px 0 20px;border-left:3px solid #bddac5;padding-left:18px}
+.prose mark,.termReading mark{background:#faecc8;color:inherit}
+.prose a,.termReading a{color:var(--green);text-underline-offset:3px}
+.prose pre,.termReading pre,.prose math[display=block]{max-width:100%;overflow:auto}
+.lessonNote{border-left:3px solid #b8d8bd;margin:24px 0;padding-left:20px}
+.lessonNote>strong{color:var(--green);font-size:15px}
+.quoted blockquote p,.still figcaption p{margin:0;color:inherit;font:inherit}
+.still.notesFigure{pointer-events:auto}
+.customCard{display:block;border:0;width:100%;min-width:0;height:250px;max-width:100%;background:transparent}
+#practice .practiceTools select{max-width:100%}
+#home .card{min-width:0}
+#reviewTopic{overflow-wrap:anywhere}
+@media (max-width:740px){#home .quickLinks{gap:2px 14px}.reviewNote .link{font-size:14px}}
+
+
+.cardContent:has(.customCard){position:relative}
+.frameAnchor{position:absolute;opacity:0;pointer-events:none}
+
+.sideFigure figcaption p{font:inherit!important;margin:0!important}
+@media(max-width:360px){
+ header .logo{max-width:calc(100% - 100px);font-size:clamp(17px,6vw,21px);line-height:1.06;overflow-wrap:anywhere}
+ header .logo svg{width:24px;flex:none}
+ header .languageChoice select{width:98px;padding-left:23px;padding-right:10px;font-size:13px}
+ header .languageChoice .icon{width:15px}
+ header nav button{font-size:13px}
+}
+@media(min-width:611px) and (max-width:800px){
+ header .logo{font-size:clamp(19px,2.9vw,23px)}
+ header nav button{font-size:13px}
+}
+
+.missRow .reviewNote{justify-content:space-between;gap:2px 20px}
+.missRow .reviewNote details{width:auto}
+.missRow .reviewNote summary{font-weight:400;font-size:14px;min-height:44px}
+.missRow .reviewNote details[open]{width:100%}
+
+
+#storageIssue{position:sticky;bottom:0;padding:4px 14px max(4px,env(safe-area-inset-bottom));background:#fff1e1;color:#6f301d;text-align:center;z-index:29;font-size:14px;line-height:1.45}
+#storageIssue button{min-height:44px;font-weight:600;text-decoration:underline;padding:0 6px}
